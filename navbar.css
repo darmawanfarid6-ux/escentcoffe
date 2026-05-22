@@ -1,0 +1,80 @@
+/* Update pada .navbar yang sudah ada */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    
+    /* Ubah background dan hilangkan shadow untuk state awal */
+    background: transparent;
+    box-shadow: none;
+    
+    /* Transisi mulus untuk semua perubahan */
+    transition: all 0.4s ease-in-out;
+    z-index: 1000; /* Pastikan navbar selalu di atas */
+}
+
+/* Tambahkan kelas baru ini di bagian bawah file */
+.navbar.scrolled {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    padding: 20px 8%; /* Sedikit mengecil agar terasa dinamis */
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: white; /* 1. Ubah ini menjadi putih */
+    transition: color 0.4s ease; /* 2. Tambahkan transisi agar mulus */
+}
+
+.nav-links{
+
+    display:flex;
+    gap:40px;
+}
+
+.nav-links a {
+    color: white; /* 1. Ubah ini menjadi putih */
+    font-weight: 500;
+    transition: color 0.4s ease; /* 2. Tambahkan transisi */
+}
+
+.nav-links a:hover {
+    color: var(--secondary); /* Warna hover saat navbar masih transparan */
+}
+
+.order-btn{
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    transition:.3s;
+}
+
+.order-btn:hover{
+
+    background:var(--dark);
+}
+
+/* Mengubah teks menjadi gelap saat navbar memiliki background putih */
+.navbar.scrolled .logo,
+.navbar.scrolled .nav-links a {
+    color: var(--dark);
+}
+
+/* Warna hover saat navbar sudah menjadi putih */
+.navbar.scrolled .nav-links a:hover {
+    color: var(--primary);
+}

@@ -1,0 +1,149 @@
+.featured{
+
+    padding:100px 8%;
+
+    background:white;
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.section-title span{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+}
+
+.section-title h2{
+
+    font-family:'Playfair Display', serif;
+
+    font-size:2.7rem;
+
+    margin-top:15px;
+
+    color:var(--dark);
+}
+
+.coffee-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
+}
+
+.coffee-card{
+
+    position:relative;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,0.08);
+
+    transition:all .4s ease;
+}
+
+.coffee-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+    0 20px 45px rgba(176,137,104,.25);
+}
+
+.coffee-card img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    transition:.5s;
+}
+
+.coffee-card:hover img{
+
+    transform:scale(1.05);
+}
+
+.coffee-content{
+
+    text-align:center;
+
+    padding:25px;
+}
+
+.coffee-content h3{
+
+    font-family:'Playfair Display', serif;
+
+    font-size:1.4rem;
+
+    margin-bottom:10px;
+
+    color:var(--dark);
+}
+
+.coffee-content span{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    color:var(--primary);
+
+    font-size:1.1rem;
+
+    font-weight:600;
+}
+
+.section-title p{
+
+    max-width:650px;
+
+    margin:20px auto 0;
+
+    color:#777;
+
+    line-height:1.8;
+}
+
+.coffee-badge{
+
+    position:absolute;
+
+    top:15px;
+
+    left:15px;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:8px 16px;
+
+    border-radius:25px;
+
+    font-size:0.8rem;
+
+    font-weight:600;
+
+    z-index:2;
+}

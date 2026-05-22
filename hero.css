@@ -1,0 +1,84 @@
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    padding:0 10%;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.35),
+        rgba(0,0,0,0.35)
+    ),
+    url('../assets/images/hero-coffee.jpg');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+
+    max-width:800px;
+}
+
+.hero h1{
+
+    font-family:'Playfair Display', serif;
+
+    font-size:4rem;
+
+    color:white;
+
+    margin-bottom:20px;
+}
+
+.hero p{
+
+    color:white;
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    margin-bottom:40px;
+}
+
+.hero-buttons{
+
+    display:flex;
+    justify-content:center;
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    transition:.3s;
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+}
+
+.btn-secondary{
+
+    border:2px solid white;
+
+    color:white;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+}

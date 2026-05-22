@@ -1,0 +1,57 @@
+.testimonials{
+
+    padding:120px 8%;
+
+    background:white;
+}
+
+.testimonial-container{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:30px;
+
+    margin-top:60px;
+}
+
+.testimonial-card {
+    background: var(--cream);
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,.05);
+    
+    /* --- Tambahan Baru --- */
+    cursor: pointer; /* Mengubah kursor jadi ikon tangan agar memancing user untuk klik */
+    border: 2px solid transparent; /* Bingkai transparan sebagai persiapan efek cahaya */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); /* Transisi mulus */
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(176, 137, 104, 0.15);
+}
+
+/* Efek BERCahaya saat DIKLIK (Active) */
+.testimonial-card:active {
+    transform: scale(0.96); /* Efek membal ke dalam seperti ditekan sungguhan */
+    box-shadow: 0 0 30px rgba(176, 137, 104, 0.5); /* Ini adalah efek cahaya/glow utamanya */
+    border-color: var(--secondary); /* Garis pinggir ikut menyala terang */
+}
+
+.testimonial-card p{
+
+    font-style:italic;
+
+    line-height:1.8;
+}
+
+.testimonial-card h4{
+
+    margin-top:20px;
+
+    color:var(--primary);
+}

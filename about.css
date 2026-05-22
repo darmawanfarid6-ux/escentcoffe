@@ -1,0 +1,68 @@
+.about{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+    padding:120px 8%;
+
+    background:var(--cream);
+}
+
+.about-image img{
+
+    width:100%;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.1);
+}
+
+.about-content span{
+
+    color:var(--primary);
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+}
+
+.about-content h2{
+
+    font-family:'Playfair Display', serif;
+
+    font-size:3rem;
+
+    margin:20px 0;
+}
+
+.about-content p{
+
+    color:#666;
+
+    line-height:1.9;
+
+    margin-bottom:20px;
+}
+
+.about-btn{
+
+    display:inline-block;
+
+    margin-top:10px;
+
+    background:var(--primary);
+
+    color:white;
+
+    padding:14px 30px;
+
+    border-radius:30px;
+}

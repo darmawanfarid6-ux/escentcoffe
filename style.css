@@ -1,0 +1,114 @@
+:root {
+
+    --primary: #B08968;
+    --secondary: #DDB892;
+    --cream: #FAF7F2;
+    --dark: #3E2723;
+    --white: #FFFFFF;
+
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--cream);
+    color:var(--dark);
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+section{
+    scroll-margin-top:120px;
+}
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(50px);
+
+    transition:all 1s ease;
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+}
+
+/* Update animasi untuk tombol-tombol utama */
+.btn-primary, 
+.about-btn, 
+.order-btn {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary:hover, 
+.about-btn:hover, 
+.order-btn:hover {
+    transform: translateY(-5px); /* Bergerak ke atas sedikit */
+    box-shadow: 0 10px 20px rgba(176, 137, 104, 0.3); /* Muncul bayangan warna primary */
+}
+
+/* 1. Pastikan keyframes ini ada */
+@keyframes float {
+    0% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-25px) rotate(15deg);
+    }
+    100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+}
+
+/* 2. Ubah absolute menjadi fixed */
+.coffee-bean {
+    position: fixed; /* <-- Ini kuncinya, agar selalu ikut saat di-scroll */
+    font-size: 45px;
+    opacity: 0.15; /* Dinaikkan sedikit agar lebih terlihat */
+    pointer-events: none; /* Agar tidak menghalangi klik pada elemen lain */
+    z-index: -1; /* Berada di belakang konten utama */
+    animation: float 6s ease-in-out infinite;
+}
+
+/* 3. Atur posisi penyebaran di layar */
+.bean-1 {
+    top: 20%;
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.bean-2 {
+    top: 50%;
+    right: 8%;
+    animation-delay: 2s; /* Delay agar naik-turunnya bergantian */
+}
+
+.bean-3 {
+    bottom: 15%;
+    left: 12%;
+    animation-delay: 4s;
+}
